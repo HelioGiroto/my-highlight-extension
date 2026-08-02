@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Destaques Coloridos</h1>
+    <p id="page" class="page">...</p>
+  </header>
+
+  <section>
+    <button id="highlight" class="primary">Destacar seleção (cor ativa)</button>
+    <p class="hint">Selecione um texto na página e clique no botão acima.</p>
+  </section>
+
+  <section>
+    <h2>Cores</h2>
+    <p class="hint">Clique numa cor para destacar a seleção atual com ela.</p>
+    <div id="swatches" class="swatches"></div>
+  </section>
+
+  <section>
+    <h2>Temas (renomear cores)</h2>
+    <div id="themes"></div>
+  </section>
+
+  <section>
+    <h2>Destaques desta página</h2>
+    <div id="list" class="list"></div>
+  </section>
+
+  <footer>
+    <button id="copy">Copiar destaques</button>
+    <button id="clear" class="warn">Limpar página</button>
+    <button id="reset" class="danger">Resetar tudo</button>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

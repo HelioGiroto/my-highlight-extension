@@ -1,0 +1,27 @@
+.hl-highlight {
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
+  cursor: default;
+}
+
+.hl-remove {
+  display: none;
+  margin-left: 3px;
+  padding: 0 4px;
+  border: none;
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.18);
+  color: #000;
+  font-size: 11px;
+  line-height: 14px;
+  cursor: pointer;
+  vertical-align: 0.1em;
+}
+
+.hl-highlight:hover .hl-remove {
+  display: inline-block;
+}
+
+.hl-remove:hover {
+  background: rgba(0, 0, 0, 0.32);
+}

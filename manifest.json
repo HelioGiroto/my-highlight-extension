@@ -1,0 +1,42 @@
+{
+  "manifest_version": 2,
+  "name": "Destaques Coloridos",
+  "version": "1.1.0",
+  "description": "Destaca trechos de texto em várias cores. Cada destaque é salvo por cor e exibido num painel onde você pode renomear os temas, copiar e limpar.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "browser_action": {
+    "default_title": "Destacar seleção (usa a cor ativa)",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "page_action": {
+    "default_title": "Destaques da página",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*", "file://*/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_end"
+    }
+  ]
+}
